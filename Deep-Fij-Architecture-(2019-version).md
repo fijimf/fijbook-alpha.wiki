@@ -1,7 +1,10 @@
 * This change to the overall architecture came from me playing with cats, cats-effect, fs2 and doobie.
+* `slick` is cool, but it is going away in favor of `doobie`.
+* Seemingly against all odds, I'm going to have to roll my own job scheduler, because all the libraries I've been able to find suck.
 * The `com.fijimf.deepfij` package will encompass the various facets/aspects of the website.
 * The different parts (currently) are:
   * `auth` - facilitate the Silhouette auth plugin
+  * `jobs` - job scheduler for other services
   * `news` - RSS and news site scraping
   * `predictions` - predicting scores and game outcomes
   * `profile` - personalization for users
