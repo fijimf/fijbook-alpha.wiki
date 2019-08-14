@@ -14,4 +14,4 @@
 * _In general_, the controllers will have the services injected.
 * _In general_, the service will return IO's and controllers will call IO.unsafeToFuture
 * While there are no immediate plans to move, such an architecture would facilitate breaking up the play monolith into discrete microservices (nanoservices?) which could be independently deployed, run and scaled.
-* The largest drawback is that this is a serious *Big Bang* refactoring.  There are not a lot of intermediate steps which leave me with working software.
+* The largest drawback is that this is a serious ***Big Bang*** refactoring.  There are not a lot of intermediate steps which leave me with working software.
